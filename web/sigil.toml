@@ -2,6 +2,7 @@
 name = "windwalker-web"
 version = "0.1.0"
 edition = "2025"
+license = "MIT OR Apache-2.0"
 sigil-version = "0.2.0"
 description = "Windwalker Native Treaty Mapping Initiative - Web Interface"
 

@@ -189,6 +189,8 @@ Historical treaty data is inherently uncertain. Windwalker makes this uncertaint
 
 ## License
 
+Dual-licensed under MIT and Apache 2.0: see [`LICENSE-MIT`](LICENSE-MIT) and [`LICENSE-APACHE`](LICENSE-APACHE).
+
 This project is dedicated to supporting indigenous land rights research and education.
 
 ## Acknowledgments
